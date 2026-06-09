@@ -1,0 +1,8 @@
+C:\Users\Uživatel\source\repos\breach\breach\bin\Debug\breach.exe.config
+C:\Users\Uživatel\source\repos\breach\breach\bin\Debug\breach.exe
+C:\Users\Uživatel\source\repos\breach\breach\bin\Debug\breach.pdb
+C:\Users\Uživatel\source\repos\breach\breach\obj\Debug\breach.csproj.AssemblyReference.cache
+C:\Users\Uživatel\source\repos\breach\breach\obj\Debug\breach.csproj.CoreCompileInputs.cache
+C:\Users\Uživatel\source\repos\breach\breach\obj\Debug\breach.exe
+C:\Users\Uživatel\source\repos\breach\breach\obj\Debug\breach.pdb
+C:\Users\Uživatel\source\repos\breach\breach\obj\Debug\breach.exe.config
